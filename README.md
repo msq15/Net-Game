@@ -11,7 +11,9 @@ Développement d'un jeu de réflexion "Net" en C, réalisé dans le cadre de ma 
 
 ## Aperçu du Gameplay
 
-<img src="./docs/gameplay.gif" width="600" alt="Net Gameplay">
+<p align="center">
+  <img src="./docs/gameplay.gif" width="600" alt="Net Gameplay">
+</p>
 
 ## Fonctionnalités clés
 
