@@ -35,7 +35,7 @@ Ce projet m'a permis de développer et de mettre en pratique des concepts avanc�
 ### Instructions
 ```bash
 # Cloner le dépôt
-git clone https://github.com/TON_PSEUDO/Net-Game.git
+git clone https://github.com/msq15/Net-Game.git
 cd Net-Game
 
 # Créer le répertoire de build et compiler
