@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>Net Game - B15</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1><span class="accent">Net</span> Game</h1>
+            <p class="subtitle">Web demo version - B15</p>
+        </header>
+
+        <button id="btnHowToPlay" class="btn-how-to-play">
+            <i class="fas fa-question-circle"></i> How to play
+        </button>
+
+        <div id="description" class="hidden">
+            <div class="description-inner">
+                <h2>Welcome to our Net Game</h2>
+                <p>This web demo brings our Net puzzle game to the browser after developing it for the terminal and SDL.
+                </p>
+                <p>Rules are simple. Net is a single-player logic puzzle where you rotate pieces on a grid to connect
+                    all nodes
+                    into
+                    a single network. Pieces represent cables with different shapes and orientations. By rotating them,
+                    you must
+                    match the edges correctly to form a connected graph.
+
+                    Click on the pieces to rotate them clockwise. Right-click to rotate counterclockwise. Use the
+                    buttons below
+                    to create a new
+                    game, shuffle, generate a random puzzle, undo, redo, or solve.
+                </p>
+                <p>Our web version supports full mouse, keyboard and touch controls. The interface is responsive with
+                    the canvas
+                    dynamically resizing based on the window size,
+                    so that the game displays correctly on both computers and smartphones. It also has support for light
+                    and
+                    dark
+                    themes, adapting to the user's system preferences, and more...</p>
+
+                <div class="controls-info">
+                    <div class="control-column">
+                        <h3>Keyboard Shortcuts:</h3>
+                        <ul>
+                            <li><kbd>N</kbd> New game</li>
+                            <li><kbd>R</kbd> Shuffle</li>
+                            <li><kbd>G</kbd> Random</li>
+                            <li><kbd>Z</kbd> Undo</li>
+                            <li><kbd>Y</kbd> Redo</li>
+                            <li><kbd>S</kbd> Solve</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <p>Developed by the B15 group members:</p>
+                    <div>Ahmed Harroui - Mohammed Squalli Houssaini - Yahya Elkayla</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-panel">
+            <div id="gameInfo" class="game-info"></div>
+
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+                <div id="result" class="result-message"></div>
+            </div>
+
+            <div id="controls" class="controls-panel">
+                <button id="btnRestart" class="btn-control">
+                    <i class="fas fa-sync-alt"></i> <span class="btn-text">Shuffle</span>
+                </button>
+                <button id="btnUndo" class="btn-control">
+                    <i class="fas fa-undo"></i> <span class="btn-text">Undo</span>
+                </button>
+                <button id="btnRedo" class="btn-control">
+                    <i class="fas fa-redo"></i> <span class="btn-text">Redo</span>
+                </button>
+                <button id="btnRandom" class="btn-control">
+                    <i class="fas fa-dice"></i> <span class="btn-text">Random</span>
+                </button>
+                <button id="btnNew" class="btn-control">
+                    <i class="fas fa-plus"></i> <span class="btn-text">New</span>
+                </button>
+                <button id="btnSolve" class="btn-control">
+                    <i class="fas fa-lightbulb"></i> <span class="btn-text">Solve</span>
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <p><em>University of Bordeaux, B15 Group, 2025</em></p>
+            <button id="toggleTheme" class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+    <script src="demo.js"></script>
+</body>
+
+</html>

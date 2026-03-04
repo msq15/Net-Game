@@ -1,0 +1,27 @@
+# Build
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+*.gcno
+*.gcda
+
+# Objets et libs
+*.o
+*.a
+
+# Executables
+game_text
+game_sdl
+game_random
+game_solve
+test_game_core
+test_game_ext
+test_game_tools
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+.DS_Store
