@@ -7,7 +7,7 @@
 
 **[Jouer à la démo en ligne dans le navigateur !](https://mohammed-squalli-houssaini.emi.u-bordeaux.fr/net-b15-projettechnoweb/game.html)**
 
-Développement d'un jeu de réflexion "Net" en C, réalisé dans le cadre de ma Licence Informatique à l'Université de Bordeaux. L'objectif du jeu est de faire pivoter des pièces sur une grille pour connecter tous les câbles en un seul réseau continu, sans boucles.
+Développement d'un jeu de réflexion "Net" en C, réalisé dans le cadre de la Licence Informatique à l'Université de Bordeaux. L'objectif du jeu est de faire pivoter des pièces sur une grille pour connecter tous les câbles en un seul réseau continu, sans boucles.
 
 ## Aperçu du Gameplay
 
@@ -17,7 +17,7 @@ Développement d'un jeu de réflexion "Net" en C, réalisé dans le cadre de ma 
 
 ## Fonctionnalités clés
 
-Ce projet m'a permis de développer et de mettre en pratique des concepts avancés en algorithmique et en architecture logicielle :
+Concepts d'algorithmique et d'architecture logicielle mis en œuvre :
 
 - **Moteur logique en C :** Gestion complète des états du jeu avec une architecture modulaire.
 - **Génération procédurale :** Algorithme de génération de grilles aléatoires garantissant l'existence d'au moins une solution (basé sur la théorie des graphes).
